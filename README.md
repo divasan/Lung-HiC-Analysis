@@ -2,6 +2,11 @@
 # Lung Hi-C Analysis
 
 ![Status](https://img.shields.io/badge/Status-Under%20Active%20Development-orange)
+[![Environment](https://img.shields.io/badge/Environment-Apptainer-8A2BE2)](https://zenodo.org/records/23401176/files/hictk_2.2.0.sif?download=1)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.23401176.svg)](https://doi.org/10.5281/zenodo.23401176)
+[![hictk](https://img.shields.io/badge/hictk-2.2.0-3776AB)](https://github.com/paulsengroup/hictk)
+
+### 3D genome organization in healthy and COPD human lung tissue
 
 ### 3D genome organization in healthy and COPD human lung tissue
 
