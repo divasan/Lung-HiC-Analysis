@@ -198,6 +198,10 @@ Hi-C contact matrices from the in-house and ENCODE datasets were merged at 5 kb 
 The merged contact matrix was then processed using hictk to generate contact matrices at 5 kb, 10 kb, 20 kb, 100 kb, 500 kb, and 1 Mb resolutions. KR normalization was performed using Juicer Tools v2.20.00.
 
 The hictk Apptainer (`.sif`) container used in this analysis is available on [Zenodo](https://doi.org/10.5281/zenodo.23401176).
+The hictk v2.2.0 Apptainer container is available on
+[Zenodo](https://doi.org/10.5281/zenodo.23401176).
+
+[Download hictk_2.2.0.sif](https://zenodo.org/records/23401176/files/hictk_2.2.0.sif?download=1)
 
 Users who already have `.hic` files can skip the Juicer processing steps and start directly with merging.
 
